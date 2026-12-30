@@ -56,7 +56,7 @@ nav{gap:18px}
 }
 @media(max-width:720px){
 body>header{flex-wrap:wrap;gap:18px;padding:18px 0 10px}
-body>header>a{font-size:22px}
+body>header>a{font-size:20px;white-space:nowrap}
 body>header>button{margin-left:0}
 nav{order:1;width:100%;font-size:14px;gap:8px}
 section,section:has(figure){display:block;padding:36px 0}
@@ -95,3 +95,5 @@ section header ul{display:flex;flex-wrap:wrap;gap:12px 0;list-style:none;padding
 section header li{font:normal 1.55rem/1.35 var(--serif);white-space:nowrap}
 section header li:not(:last-child)::after{content:" / ";color:var(--accent);margin-inline:12px}
 @media(max-width:520px){section header li{font-size:1.18rem}}
+
+@media(max-width:370px){body>header>a{font-size:18px;gap:6px}body>header>a svg{width:32px}}
